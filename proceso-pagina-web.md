@@ -59,7 +59,7 @@
 | Teléfono principal | +593 98 358 3325 |
 | Teléfono secundario | +593 97 899 7247 |
 | Correo | ventas_previfuego@hotmail.com |
-| Dirección | Portete #3007 y Gallegos Lara, Guayaquil |
+| Dirección | Av. Quito y Rosendo Avilés, Guayaquil |
 | Horario | Lunes a Viernes 8:00 — 17:00 |
 | Instagram | @PYROSHIELD_GYE |
 | Facebook | /previfuego |
@@ -787,7 +787,7 @@ Presentado como grid compacto (3×2) con layout lateral: texto a la izquierda, c
 6 ventajas en grid 3×2:
 
 1. **💰 Los precios más bajos de Guayaquil** — Compramos directamente al fabricante en China. Sin intermediarios.
-2. **🏭 Taller propio en Guayaquil** — Portete #3007 y Gallegos Lara. Completamente equipado.
+2. **🏭 Taller propio en Guayaquil** — Av. Quito y Rosendo Avilés. Completamente equipado.
 3. **👷 Técnicos propios y calificados** — No subcontratamos. Personal directo con más de 25 años.
 4. **📦 Stock permanente** — Siempre tenemos inventario. Atendemos el mismo día.
 5. **🔄 Extintores en préstamo** — Mientras tus extintores están en recarga, te prestamos provisionales.
@@ -955,7 +955,7 @@ Grupo KFC Ecuador · Papa John's · Toro Asado · Novocentro · Iceland Market �
 |---|---|
 | 📅 Días | Lunes a Viernes |
 | 🕐 Horario | 8:00 AM — 5:00 PM |
-| 📍 Taller | Portete #3007, Guayaquil |
+| 📍 Taller | Av. Quito y Rosendo Avilés, Guayaquil |
 | ⚡ Respuesta | Menos de 1 hora en horario laboral |
 
 ### Texto
@@ -978,7 +978,7 @@ Botón: "💬 Escribir por WhatsApp" → `https://wa.me/593983583325?text=Hola,%
 - ventas_previfuego@hotmail.com
 
 **📍 Taller**
-- Portete #3007 y Gallegos Lara
+- Av. Quito y Rosendo Avilés
 - Guayaquil, Ecuador
 - Lunes a Viernes 8:00 — 17:00
 
@@ -986,7 +986,7 @@ Botón: "💬 Escribir por WhatsApp" → `https://wa.me/593983583325?text=Hola,%
 Google Maps iframe con coordenadas:
 - Latitud: -2.1962
 - Longitud: -79.8959
-- Referencia: `https://maps.app.goo.gl/NU8bJ8vk5WrEAfi3A`
+- Referencia: `https://maps.app.goo.gl/qFGViyQZsvDN2vM5A`
 
 ---
 
@@ -1417,15 +1417,15 @@ Labels utilizados:
   "email": "info@previfuego.com.ec",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Portete de Tarqui y Joaquín Orrantia",
+    "streetAddress": "Av. Quito y Rosendo Avilés",
     "addressLocality": "Guayaquil",
     "addressRegion": "Guayas",
     "addressCountry": "EC"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": -2.1894,
-    "longitude": -79.8891
+    "latitude": -2.2155725,
+    "longitude": -79.8972844
   },
   "areaServed": ["Guayaquil", "Samborondón", "Daule"],
   "hasOfferCatalog": {
@@ -1543,8 +1543,8 @@ Todas en `img/`, formato `.webp`, nombres en mayúsculas con espacios.
 | WhatsApp 2 | +593 97 899 7247 (0978-997-247) |
 | Email negocio | ventas_previfuego@hotmail.com |
 | Email schema | info@previfuego.com.ec |
-| Dirección | Portete #3007 y Gallegos Lara, Guayaquil |
-| Dirección schema | Portete de Tarqui y Joaquín Orrantia, Guayaquil |
+| Dirección | Av. Quito y Rosendo Avilés, Guayaquil |
+| Dirección schema | Av. Quito y Rosendo Avilés, Guayaquil |
 | RUC | 0952773976001 |
 
 ### Links de WhatsApp en la página
