@@ -8,7 +8,7 @@
 **Nombre:** Previfuego / Pyroshield
 **Rubro:** Recarga, mantenimiento e instalación de equipos contra incendios
 **Ubicación:** Guayaquil, Ecuador
-**Taller:** Portete #3007 y Gallegos Lara, Guayaquil
+**Local:** Av. Quito y Rosendo Avilés, Guayaquil (desde dic 2026; antes Portete #3007 y Gallegos Lara). Maps: https://maps.app.goo.gl/qFGViyQZsvDN2vM5A
 **Teléfono / WhatsApp:** 0983583325
 **Correo Previfuego:** ventas_previfuego@hotmail.com
 **Correo Pyroshield:** ventas_pyroshield@hotmail.com
